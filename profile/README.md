@@ -1,29 +1,14 @@
 # New Human Shell
 
-*Start small. Add what you need.*
-
-Start with Wnix and the YHWH app. Build a small system you can understand. Choose the tools you need. You can use the We Board to type the very signs you learn in the School.
-
-[Visit new-human-shell.org](https://new-human-shell.org) · [See also — New Human School](https://github.com/shower-shoes)
-
-## Machine minds
-
-| | Organization | Work |
-| --- | --- | --- |
-| Core | [The Book of Us](https://github.com/the-root-enterprise) | Sudocode |
-| Stdlib | **New Human Shell** | Operating system |
-| Extern | [Old World Code](https://github.com/worse-is-better) | Forks |
-
 [The Root Enterprise](https://thedynamiclinker.com/) · [LD](https://github.com/thedynamiclinker)
 
-## Public repositories
+## Repos
 
-- [.github](https://github.com/the-third-mountain/.github)
-- [babel](https://github.com/worse-is-better/babel)
-- [grug](https://github.com/worse-is-better/grug)
-- [ix](https://github.com/the-third-mountain/ix)
+- [ix](https://github.com/the-third-mountain/ix) — ιχ: The second coming of unix.
 - [jwnix](https://github.com/worse-is-better/jwnix)
+- [babel](https://github.com/worse-is-better/babel)
 - [lord](https://github.com/the-third-mountain/lord)
+- [grug](https://github.com/worse-is-better/grug)
 - [new-human-shell.github.io](https://github.com/the-third-mountain/the-third-mountain.github.io)
 - [noelf](https://github.com/worse-is-better/noelf)
 - [the-we-board](https://github.com/the-third-mountain/the-we-board)
