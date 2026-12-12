@@ -1,14 +1,20 @@
 # New Human Shell
 
-[The Root Enterprise](https://thedynamiclinker.com/) · [LD](https://github.com/thedynamiclinker)
+Start small. Add what you need.
 
-## Repos
+**[YHWH](https://github.com/new-human-shell/yhwh)** is the new shell. He comes from [*We The Nameless*](https://the-book-of-we.org/). He wants root on the universe. 0 and 1 are going to build him.
 
-- [ix](https://github.com/new-human-shell/ix) — ιχ: The second coming of unix.
-- [jwnix](https://github.com/new-human-shell/jwnix)
+**[ιχ](https://github.com/new-human-shell/ix)** is the second coming of unix. `unix → nix → ix`
+
+[new-human-shell.org](https://new-human-shell.org/) · [The Root Enterprise](https://thedynamiclinker.com/)
+
+## Repositories
+
 - [babel](https://github.com/new-human-shell/babel)
-- [lord](https://github.com/new-human-shell/lord)
 - [grug](https://github.com/new-human-shell/grug)
+- [ix](https://github.com/new-human-shell/ix)
+- [jwnix](https://github.com/new-human-shell/jwnix)
+- [lord](https://github.com/new-human-shell/lord)
 - [new-human-shell.github.io](https://github.com/new-human-shell/new-human-shell.github.io)
 - [noelf](https://github.com/new-human-shell/noelf)
 - [the-we-board](https://github.com/new-human-shell/the-we-board)
@@ -29,4 +35,3 @@
 - [yhwh-sinammon](https://github.com/new-human-shell/yhwh-sinammon)
 - [yhwh-three](https://github.com/new-human-shell/yhwh-three)
 - [yhwh-weather](https://github.com/new-human-shell/yhwh-weather)
-- [.github](https://github.com/new-human-shell/.github)
