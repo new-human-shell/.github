@@ -11,6 +11,7 @@ Start small. Add what you need.
 ## Repositories
 
 - [babel](https://github.com/new-human-shell/babel)
+- [box](https://github.com/new-human-shell/box)
 - [grug](https://github.com/new-human-shell/grug)
 - [ix](https://github.com/new-human-shell/ix)
 - [jwnix](https://github.com/new-human-shell/jwnix)
