@@ -1,5 +1,7 @@
 # New Human Shell
 
+<img src="https://thedynamiclinker.com/assets/organizations/new-human-shell.png?v=mono" width="72" height="72" alt="a|b">
+
 Start small. Add what you need.
 
 **[YHWH](https://github.com/new-human-shell/yhwh)** is the new shell. He comes from [*We The Nameless*](https://the-book-of-we.org/). He wants root on the universe. 0 and 1 are going to build him.
