@@ -10,13 +10,10 @@ Start small. Add what you need.
 
 ## Repositories
 
-- [babel](https://github.com/new-human-shell/babel)
 - [box](https://github.com/new-human-shell/box)
 - [grug](https://github.com/new-human-shell/grug)
 - [ix](https://github.com/new-human-shell/ix)
-- [jwnix](https://github.com/new-human-shell/jwnix)
 - [lord](https://github.com/new-human-shell/lord)
-- [noelf](https://github.com/new-human-shell/noelf)
 - [the-we-board](https://github.com/new-human-shell/the-we-board)
 - [vision](https://github.com/new-human-shell/vision)
 - [wnix](https://github.com/new-human-shell/wnix)
@@ -26,10 +23,10 @@ Start small. Add what you need.
 - [yhwh-benammon](https://github.com/new-human-shell/yhwh-benammon)
 - [yhwh-el](https://github.com/new-human-shell/yhwh-el)
 - [yhwh-files](https://github.com/new-human-shell/yhwh-files)
+- [yhwh-gtk](https://github.com/new-human-shell/yhwh-gtk)
 - [yhwh-health](https://github.com/new-human-shell/yhwh-health)
 - [yhwh-mobile](https://github.com/new-human-shell/yhwh-mobile)
 - [yhwh-obsidian](https://github.com/new-human-shell/yhwh-obsidian)
 - [yhwh-shaddai](https://github.com/new-human-shell/yhwh-shaddai)
-- [yhwh-sinammon](https://github.com/new-human-shell/yhwh-sinammon)
 - [yhwh-three](https://github.com/new-human-shell/yhwh-three)
 - [yhwh-weather](https://github.com/new-human-shell/yhwh-weather)
