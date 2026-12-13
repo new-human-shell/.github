@@ -1,6 +1,6 @@
 # New Human Shell
 
-<img src="https://thedynamiclinker.com/assets/organizations/new-human-shell.png?v=mono" width="72" height="72" alt="a|b">
+<img src="https://thedynamiclinker.com/assets/organizations/new-human-shell.png?v=mono-light" width="72" height="72" alt="a|b">
 
 Start small. Add what you need.
 
