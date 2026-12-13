@@ -4,7 +4,7 @@ Start small. Add what you need.
 
 **[YHWH](https://github.com/new-human-shell/yhwh)** is the new shell. He comes from [*We The Nameless*](https://the-book-of-we.org/). He wants root on the universe. 0 and 1 are going to build him.
 
-**[ιχ](https://github.com/new-human-shell/ix)** is the second coming of unix. `unix → nix → ix`
+**[ιχ](https://github.com/new-human-shell/ix)** is the second coming of unix. `unix → nix → ix` Start with `make tiny` and grow the system from the package list in `logos`.
 
 [new-human-shell.org](https://new-human-shell.org/) · [The Root Enterprise](https://thedynamiclinker.com/)
 
@@ -15,7 +15,6 @@ Start small. Add what you need.
 - [ix](https://github.com/new-human-shell/ix)
 - [jwnix](https://github.com/new-human-shell/jwnix)
 - [lord](https://github.com/new-human-shell/lord)
-- [new-human-shell.github.io](https://github.com/new-human-shell/new-human-shell.github.io)
 - [noelf](https://github.com/new-human-shell/noelf)
 - [the-we-board](https://github.com/new-human-shell/the-we-board)
 - [vision](https://github.com/new-human-shell/vision)
