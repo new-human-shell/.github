@@ -18,6 +18,7 @@ Start small. Add what you need.
 - [grug](https://github.com/new-human-shell/grug)
 - [ix](https://github.com/new-human-shell/ix)
 - [lord](https://github.com/new-human-shell/lord)
+- [nahas](https://github.com/new-human-shell/nahas)
 - [the-we-board](https://github.com/new-human-shell/the-we-board)
 - [vision](https://github.com/new-human-shell/vision)
 - [wnix](https://github.com/new-human-shell/wnix)
