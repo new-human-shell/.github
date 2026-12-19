@@ -27,6 +27,7 @@ Start small. Add what you need.
 - [yhwh-alarm](https://github.com/new-human-shell/yhwh-alarm)
 - [yhwh-baal](https://github.com/new-human-shell/yhwh-baal)
 - [yhwh-cinnamon](https://github.com/new-human-shell/yhwh-cinnamon) — YHWH as a Cinnamon desktop session.
+- [yhwh-cloud](https://github.com/new-human-shell/yhwh-cloud) — Local Markdown notes, offline sync and an Android client, built on SilverBullet.
 - [yhwh-el](https://github.com/new-human-shell/yhwh-el)
 - [yhwh-files](https://github.com/new-human-shell/yhwh-files)
 - [yhwh-health](https://github.com/new-human-shell/yhwh-health)
